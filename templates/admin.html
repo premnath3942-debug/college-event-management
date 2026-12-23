@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#fff7ed}
+.header{background:linear-gradient(135deg,#7c2d12,#ea580c,#f59e0b);color:white;text-align:center;padding:25px}
+.header h2{color:#fde68a;font-size:16px;margin-top:5px}
+.container{max-width:1000px;margin:30px auto;padding:20px}
+h3{color:#9a3412;text-align:center;font-size:26px;margin-bottom:20px}
+table{width:100%;background:white;border-collapse:collapse;border-radius:12px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,0.12)}
+th{background:#9a3412;color:#fde68a;padding:14px;text-align:left}
+td{padding:13px;border-bottom:1px solid #ffedd5}
+a{display:inline-block;margin-bottom:15px;color:#ea580c;font-weight:bold;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>SRIMAD ANDAVAN ARTS AND SCIENCE COLLEGE</h1>
+<h2>(AUTONOMOUS)</h2>
+</div>
+
+<div class="container">
+<a href="/">← Back to Home</a>
+<h3>Admin Panel - Registrations</h3>
+<table>
+<tr><th>Event</th><th>Student Name</th><th>Department</th><th>Phone</th></tr>
+{% for r in registrations %}
+<tr><td>{{r.event}}</td><td>{{r.name}}</td><td>{{r.dept}}</td><td>{{r.phone}}</td></tr>
+{% endfor %}
+</table>
+</div>
+</body>
+</html>
