@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRIMAD ANDAVAN ARTS AND SCIENCE COLLEGE</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#fff7ed}
+.header{background:linear-gradient(135deg,#7c2d12,#ea580c,#f59e0b);color:white;text-align:center;padding:35px 20px}
+.header h1{font-size:32px;letter-spacing:1px}
+.header h2{color:#fde68a;font-size:18px;margin-top:8px}
+.header p{margin-top:10px}
+.container{max-width:1100px;margin:30px auto;padding:20px}
+.title{text-align:center;color:#9a3412;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:white;border-top:6px solid #f59e0b;border-radius:15px;padding:25px;box-shadow:0 5px 15px rgba(0,0,0,0.12)}
+.card h3{color:#9a3412;font-size:24px;margin-bottom:10px}
+.card p{color:#555;margin:8px 0}
+.btn{display:inline-block;background:linear-gradient(135deg,#ea580c,#f59e0b);color:white;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:bold;margin-top:15px}
+.footer{text-align:center;background:#431407;color:#fde68a;padding:20px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>SRIMAD ANDAVAN ARTS AND SCIENCE COLLEGE</h1>
+<h2>(AUTONOMOUS)</h2>
+<p>College Event Management System</p>
+</div>
+
+<div class="container">
+<h2 class="title">Upcoming Events 2026</h2>
+<div class="grid">
+{% for event in events %}
+<div class="card">
+<h3>{{event.name}}</h3>
+<p><b>Date:</b> {{event.date}}</p>
+<p><b>Venue:</b> {{event.venue}}</p>
+<a class="btn" href="/register/{{event.id}}">Register Now</a>
+</div>
+{% endfor %}
+</div>
+</div>
+
+<div class="footer">SRIMAD ANDAVAN ARTS AND SCIENCE COLLEGE (AUTONOMOUS)</div>
+
+</body>
+</html>
